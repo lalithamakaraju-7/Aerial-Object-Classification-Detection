@@ -63,6 +63,18 @@ YOLOv8 detects Birds and Drones and identifies their locations using bounding bo
 ## Dataset
 The dataset contains Bird and Drone images divided into training, validation, and testing sets.
 
+## Project Results & Screenshots
+
+### 1. CNN Image Classification
+The CNN model classifies aerial images into Bird and Drone categories.
+
+![CNN Classification](images/CNN%20Classification.jpeg)
+
+### 2. YOLOv8 Object Detection
+The YOLOv8 model detects Birds and Drones and displays bounding boxes around detected objects.
+
+![YOLOv8 Detection](images/YOLOV8_detection.jpeg)
+
 ## Future Improvements
 - Increase dataset diversity.
 - Improve bird detection recall.
